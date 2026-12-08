@@ -435,7 +435,7 @@ spc_tbl_ [344 × 8] (S3: spec_tbl_df/tbl_df/tbl/data.frame)
   ..   sex = col_character(),
   ..   year = col_character()
   .. )
- - attr(*, "problems")=<pointer: 0x58bc3b7b5fc0> 
+ - attr(*, "problems")=<pointer: 0x579b7177c210> 
 ```
 
 ``` r
@@ -463,7 +463,7 @@ gropd_df [344 × 8] (S3: grouped_df/tbl_df/tbl/data.frame)
   ..   sex = col_character(),
   ..   year = col_character()
   .. )
- - attr(*, "problems")=<pointer: 0x58bc3b7b5fc0> 
+ - attr(*, "problems")=<pointer: 0x579b7177c210> 
  - attr(*, "groups")= tibble [3 × 2] (S3: tbl_df/tbl/data.frame)
   ..$ island: chr [1:3] "Biscoe" "Dream" "Torgersen"
   ..$ .rows : list<int> [1:3] 
@@ -845,9 +845,9 @@ body_mass_10penguins_byspecies
 # A tibble: 3 × 2
   species   mean_body_mass
   <chr>              <dbl>
-1 Gentoo             5265 
-2 Chinstrap          3832.
-3 Adelie             3735.
+1 Gentoo             5035 
+2 Chinstrap          3718.
+3 Adelie             3928.
 ```
 
 :::::::::::::::::::::::::
